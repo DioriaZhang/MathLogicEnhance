@@ -1,0 +1,18 @@
+# 忽略 python 缓存
+__pycache__/
+*.py[cod]
+
+# 忽略所有数据文件夹
+data/raw/
+data/processed/
+
+# 忽略训练产出的模型 (最重要！！！)
+saves/
+output/
+checkpoint-*/
+*.pth
+*.safetensors
+
+# 忽略环境
+venv/
+.env
